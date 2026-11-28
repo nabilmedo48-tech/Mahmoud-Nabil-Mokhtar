@@ -1,0 +1,1386 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>محمود نبيل مختار عبد الرحمن | Academic Librarian — مكتبة جامعة بدر بالقاهرة</title>
+    <meta name="description" content="البورتفوليو الشخصي لمحمود نبيل مختار عبد الرحمن - Academic Librarian في جامعة بدر بالقاهرة، أخصائي فهرسة وصفية وبيانات وصفية، ومحلل بيانات وذكاء أعمال.">
+
+    <!-- Global Image Fallback Handler defined on window before any image renders -->
+    <script>
+        (function () {
+            const DEFAULT_PHOTO = "15e87e3d-8986-4456-a85b-d8f25c908b71_5.png";
+            const CANDIDATE_PHOTOS = [
+                "15e87e3d-8986-4456-a85b-d8f25c908b71_5.png",
+                "15e87e3d-8986-4456-a85b-d8f25c908b71_4.png",
+                "15e87e3d-8986-4456-a85b-d8f25c908b71_3.png",
+                "15e87e3d-8986-4456-a85b-d8f25c908b71_2.png",
+                "15e87e3d-8986-4456-a85b-d8f25c908b71.png",
+                "./15e87e3d-8986-4456-a85b-d8f25c908b71_5.png"
+            ];
+            const PLACEHOLDER_SVG = "https://placehold.co/600x760/111318/D4AF37?text=Mahmoud+Nabil+Mokhtar";
+
+            window.__PORTRAIT_DEFAULT__ = DEFAULT_PHOTO;
+            window.__PORTRAIT_CANDIDATES__ = CANDIDATE_PHOTOS;
+            window.__PORTRAIT_FALLBACK_SVG__ = PLACEHOLDER_SVG;
+
+            /**
+             * Handles fallback image resolution across localStorage, candidate filenames, and placeholder.
+             */
+            function handleImageFallback(imgEl) {
+                if (!imgEl) return;
+                try {
+                    const savedPhoto = localStorage.getItem("mn_owner_portrait_v1");
+                    if (savedPhoto && savedPhoto.startsWith("data:image/") && imgEl.dataset.triedSaved !== "1") {
+                        imgEl.dataset.triedSaved = "1";
+                        imgEl.src = savedPhoto;
+                        return;
+                    }
+
+                    const step = parseInt(imgEl.dataset.fallbackStep || "0", 10);
+                    if (step < CANDIDATE_PHOTOS.length) {
+                        imgEl.dataset.fallbackStep = String(step + 1);
+                        imgEl.src = CANDIDATE_PHOTOS[step];
+                        return;
+                    }
+
+                    if (imgEl.dataset.fallbackDone !== "1") {
+                        imgEl.dataset.fallbackDone = "1";
+                        imgEl.src = PLACEHOLDER_SVG;
+                    }
+                } catch (_err) {
+                    if (imgEl.dataset.fallbackDone !== "1") {
+                        imgEl.dataset.fallbackDone = "1";
+                        imgEl.src = PLACEHOLDER_SVG;
+                    }
+                }
+            }
+
+            window.handleImageFallback = handleImageFallback;
+        })();
+    </script>
+
+    <!-- Google Fonts: Cairo, Tajawal, Plus Jakarta Sans, Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        obsidian: '#090A0D',
+                        charcoal: '#111318',
+                        charcoalLight: '#181B22',
+                        gold: {
+                            DEFAULT: '#D4AF37',
+                            light: '#E5C158',
+                            dark: '#A8861E',
+                            soft: 'rgba(212, 175, 55, 0.14)'
+                        },
+                        ivory: '#F4F4F6',
+                        muted: '#9CA3AF'
+                    },
+                    fontFamily: {
+                        ar: ['Cairo', 'Tajawal', 'sans-serif'],
+                        en: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif']
+                    },
+                    boxShadow: {
+                        'gold-sm': '0 0 24px -6px rgba(212, 175, 55, 0.28)',
+                        'gold-lg': '0 24px 60px -15px rgba(0, 0, 0, 0.92), 0 0 48px -12px rgba(212, 175, 55, 0.28)'
+                    }
+                }
+            }
+        };
+    </script>
+
+    <style>
+        html[lang="ar"] body {
+            font-family: 'Cairo', 'Tajawal', sans-serif;
+            background-color: #090A0D;
+            color: #F4F4F6;
+        }
+
+        html[lang="en"] body {
+            font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+            background-color: #090A0D;
+            color: #F4F4F6;
+        }
+
+        .subtle-grid {
+            background-size: 44px 44px;
+            background-image:
+                linear-gradient(to right, rgba(212, 175, 55, 0.035) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(212, 175, 55, 0.035) 1px, transparent 1px);
+        }
+
+        .gold-text {
+            background: linear-gradient(135deg, #F3DC8C 0%, #D4AF37 52%, #E5C158 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .luxury-panel {
+            background: linear-gradient(155deg, rgba(17, 19, 24, 0.95) 0%, rgba(9, 10, 13, 0.98) 100%);
+            border: 1px solid rgba(255, 255, 255, 0.075);
+            transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .luxury-panel:hover {
+            border-color: rgba(212, 175, 55, 0.45);
+            transform: translateY(-3px);
+            box-shadow: 0 18px 40px -15px rgba(0, 0, 0, 0.88), 0 0 24px -10px rgba(212, 175, 55, 0.22);
+        }
+
+        .portrait-stage {
+            background: radial-gradient(circle at 50% 20%, #232732 0%, #111318 68%, #090A0D 100%);
+            border: 1.5px solid rgba(212, 175, 55, 0.45);
+        }
+
+        .portrait-stage.drag-active {
+            border-color: #E5C158;
+            box-shadow: 0 0 0 4px rgba(212, 175, 55, 0.24), 0 24px 60px -15px rgba(0, 0, 0, 0.92);
+        }
+
+        .portrait-photo {
+            object-fit: cover;
+            object-position: top center;
+        }
+
+        .reveal-item {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.65s ease, transform 0.65s ease;
+        }
+
+        .reveal-item.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #090A0D;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #232630;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #D4AF37;
+        }
+    </style>
+</head>
+<body class="bg-obsidian text-ivory antialiased selection:bg-gold selection:text-obsidian overflow-x-hidden">
+
+    <!-- Owner-Only File Input -->
+    <input type="file" id="portrait-file-input" accept="image/*" class="hidden" onchange="handlePhotoUpload(event)">
+
+    <!-- Toast Notification Banner -->
+    <div id="toast-banner" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 translate-y-4 transition-all duration-300">
+        <div class="flex items-center gap-3 px-5 py-3 rounded-full bg-charcoal border border-gold/50 shadow-gold-lg text-sm font-semibold text-ivory">
+            <span class="w-6 h-6 rounded-full bg-gold/20 text-gold flex items-center justify-center flex-shrink-0">
+                <i class="fa-solid fa-check text-xs"></i>
+            </span>
+            <span id="toast-text">تم التنفيذ بنجاح</span>
+        </div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="fixed top-0 inset-x-0 z-40 bg-obsidian/90 backdrop-blur-xl border-b border-white/[0.07]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20 gap-3">
+                <!-- Brand & Navbar Avatar -->
+                <a href="#top" class="flex items-center gap-3 min-w-0 group">
+                    <div class="w-11 h-11 rounded-xl overflow-hidden border border-gold/50 bg-charcoal flex-shrink-0">
+                        <img data-portrait-img
+                             src="15e87e3d-8986-4456-a85b-d8f25c908b71_5.png"
+                             onerror="handleImageFallback(this)"
+                             alt="Mahmoud Nabil Mokhtar"
+                             class="w-full h-full portrait-photo">
+                    </div>
+                    <div class="truncate">
+                        <span class="block font-bold text-sm sm:text-base text-ivory group-hover:text-gold transition-colors truncate"
+                              data-ar="محمود نبيل مختار"
+                              data-en="Mahmoud Nabil Mokhtar">محمود نبيل مختار</span>
+                        <span class="block text-xs text-muted truncate"
+                              data-ar="Academic Librarian • جامعة بدر بالقاهرة"
+                              data-en="Academic Librarian • Badr University in Cairo">Academic Librarian • جامعة بدر بالقاهرة</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden xl:flex items-center gap-6 text-sm font-medium text-muted">
+                    <a href="#summary" class="hover:text-gold transition-colors" data-ar="نبذة عامة" data-en="Summary">نبذة عامة</a>
+                    <a href="#experience" class="hover:text-gold transition-colors" data-ar="الخبرات" data-en="Experience">الخبرات</a>
+                    <a href="#qualifications" class="hover:text-gold transition-colors" data-ar="المهارات والمؤهلات" data-en="Skills & Qualifications">المهارات والمؤهلات</a>
+                    <a href="#certifications" class="hover:text-gold transition-colors" data-ar="الدورات والشهادات" data-en="Certifications">الدورات والشهادات</a>
+                    <a href="#contact" class="hover:text-gold transition-colors" data-ar="التواصل" data-en="Contact">التواصل</a>
+                </nav>
+
+                <!-- Owner Lock Toggle + Language Switcher + Mobile Menu -->
+                <div class="flex items-center gap-2 flex-shrink-0">
+                    <button type="button" id="owner-mode-btn" onclick="toggleOwnerMode()"
+                            class="px-3 py-2 rounded-xl bg-charcoal hover:bg-charcoalLight border border-gold/35 text-xs font-bold text-gold transition-all flex items-center gap-1.5"
+                            title="Owner Mode Lock / Unlock">
+                        <i id="owner-mode-icon" class="fa-solid fa-lock-open"></i>
+                        <span id="owner-mode-label" data-ar="وضع المالك: مفعل" data-en="Owner: Unlocked">وضع المالك: مفعل</span>
+                    </button>
+
+                    <button type="button" id="lang-switch-btn" onclick="toggleLanguage()"
+                            class="px-3.5 py-2 rounded-xl bg-gold hover:bg-gold-light text-obsidian font-bold text-xs transition-all flex items-center gap-1.5 shadow-gold-sm">
+                        <i class="fa-solid fa-language text-sm"></i>
+                        <span id="lang-switch-label">English</span>
+                    </button>
+
+                    <button type="button" onclick="toggleMobileDrawer()"
+                            class="xl:hidden w-10 h-10 rounded-xl bg-charcoal border border-white/10 hover:border-gold/40 flex items-center justify-center text-ivory hover:text-gold transition-colors"
+                            aria-label="Toggle Menu">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Drawer -->
+        <div id="mobile-drawer" class="hidden xl:hidden bg-charcoal border-b border-white/10 px-4 py-4 space-y-2">
+            <a href="#summary" onclick="toggleMobileDrawer()" class="block px-4 py-2.5 rounded-xl text-sm font-medium text-ivory hover:bg-obsidian hover:text-gold" data-ar="نبذة عامة" data-en="Summary">نبذة عامة</a>
+            <a href="#experience" onclick="toggleMobileDrawer()" class="block px-4 py-2.5 rounded-xl text-sm font-medium text-ivory hover:bg-obsidian hover:text-gold" data-ar="الخبرات العملية" data-en="Experience">الخبرات العملية</a>
+            <a href="#qualifications" onclick="toggleMobileDrawer()" class="block px-4 py-2.5 rounded-xl text-sm font-medium text-ivory hover:bg-obsidian hover:text-gold" data-ar="المهارات والمؤهلات" data-en="Skills & Qualifications">المهارات والمؤهلات</a>
+            <a href="#certifications" onclick="toggleMobileDrawer()" class="block px-4 py-2.5 rounded-xl text-sm font-medium text-ivory hover:bg-obsidian hover:text-gold" data-ar="الدورات والشهادات" data-en="Certifications">الدورات والشهادات</a>
+            <a href="#contact" onclick="toggleMobileDrawer()" class="block px-4 py-2.5 rounded-xl text-sm font-medium text-ivory hover:bg-obsidian hover:text-gold" data-ar="بيانات التواصل" data-en="Contact Details">بيانات التواصل</a>
+        </div>
+    </header>
+
+    <!-- Owner PIN Unlock Modal (Shown when locked and owner clicks Unlock) -->
+    <div id="owner-pin-modal" onclick="closeOwnerPinModal()" class="fixed inset-0 z-50 hidden bg-obsidian/90 backdrop-blur-md flex items-center justify-center p-4">
+        <div onclick="event.stopPropagation()" class="max-w-sm w-full rounded-3xl bg-charcoal border border-gold/45 p-6 shadow-gold-lg space-y-4">
+            <div class="flex items-center justify-between">
+                <h3 class="text-base font-extrabold text-ivory flex items-center gap-2">
+                    <i class="fa-solid fa-shield-halved text-gold"></i>
+                    <span data-ar="تفعيل وضع المالك (إدارة الصورة)" data-en="Unlock Owner Photo Control">تفعيل وضع المالك (إدارة الصورة)</span>
+                </h3>
+                <button type="button" onclick="closeOwnerPinModal()" class="text-muted hover:text-ivory">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <p class="text-xs text-muted leading-relaxed"
+               data-ar="أدخل رمز PIN الخاص بالمالك (الافتراضي: 2026) لتفعيل رفع أو استبدال أو استعادة الصورة الشخصية."
+               data-en="Enter your owner PIN (default: 2026) to upload, replace, or reset the personal photo.">
+                أدخل رمز PIN الخاص بالمالك (الافتراضي: 2026) لتفعيل رفع أو استبدال أو استعادة الصورة الشخصية.
+            </p>
+            <input type="password" id="owner-pin-input" maxlength="12" placeholder="••••"
+                   onkeydown="if(event.key==='Enter') submitOwnerPin()"
+                   class="w-full px-4 py-2.5 rounded-xl bg-obsidian border border-white/15 focus:border-gold outline-none text-sm text-ivory">
+            <p id="owner-pin-error" class="text-xs text-rose-400 hidden"
+               data-ar="رمز PIN غير صحيح. حاول مرة أخرى."
+               data-en="Incorrect PIN. Please try again.">رمز PIN غير صحيح. حاول مرة أخرى.</p>
+            <div class="flex items-center gap-2 pt-1">
+                <button type="button" onclick="submitOwnerPin()"
+                        class="flex-1 py-2.5 px-4 rounded-xl bg-gold hover:bg-gold-light text-obsidian text-xs font-extrabold transition-colors">
+                    <span data-ar="تأكيد التفعيل" data-en="Unlock">تأكيد التفعيل</span>
+                </button>
+                <button type="button" onclick="closeOwnerPinModal()"
+                        class="py-2.5 px-4 rounded-xl bg-obsidian hover:bg-charcoalLight border border-white/10 text-xs font-bold text-muted">
+                    <span data-ar="إلغاء" data-en="Cancel">إلغاء</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="top" class="pt-28 pb-16 lg:pt-36 lg:pb-24 subtle-grid relative overflow-hidden">
+        <div class="absolute top-24 right-1/4 w-96 h-96 bg-gold/10 rounded-full blur-[140px] pointer-events-none"></div>
+        <div class="absolute bottom-8 left-1/4 w-80 h-80 bg-gold/[0.06] rounded-full blur-[130px] pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+                <!-- Hero Text Content (7 Cols) -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-start">
+                    <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-charcoal border border-gold/35 text-xs sm:text-sm font-semibold text-gold shadow-gold-sm">
+                        <span class="w-2 h-2 rounded-full bg-gold animate-pulse"></span>
+                        <span>Academic Librarian • <span data-ar="جامعة بدر بالقاهرة" data-en="Badr University in Cairo">جامعة بدر بالقاهرة</span></span>
+                    </div>
+
+                    <div class="space-y-2.5">
+                        <h1 class="text-3xl sm:text-5xl lg:text-[3.35rem] font-extrabold text-ivory leading-tight">
+                            <span data-ar="محمود نبيل مختار عبد الرحمن" data-en="Mahmoud Nabil Mokhtar Abdulrahman">محمود نبيل مختار عبد الرحمن</span>
+                            <span class="block text-2xl sm:text-3xl lg:text-4xl gold-text mt-1">Academic Librarian</span>
+                        </h1>
+                        <p class="text-base sm:text-xl font-semibold text-ivory/90 pt-1"
+                           data-ar="مكتبة جامعة بدر بالقاهرة • أخصائي فهرسة وصفية وبيانات وصفية • تحليل بيانات وذكاء أعمال"
+                           data-en="Badr University in Cairo • Descriptive Cataloging & Metadata Specialist • Data Analytics & BI">
+                            مكتبة جامعة بدر بالقاهرة • أخصائي فهرسة وصفية وبيانات وصفية • تحليل بيانات وذكاء أعمال
+                        </p>
+                    </div>
+
+                    <p class="text-muted text-sm sm:text-base lg:text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0"
+                       data-ar="أعمل كـ Academic Librarian في جامعة بدر بالقاهرة، بخبرة تتجاوز 4 سنوات في الفهرسة الوصفية للمواد الأكاديمية العربية وفق معايير MARC21 وRDA وتصنيف ديوي العشري DDC ونظام Koha، مع 29,023 تسجيلة ببليوجرافية بدقة 98.86% في دار المنظومة وأكثر من 10,000 مادة في Egyptian Prime Vision، معززة بمهارات تحليل البيانات والذكاء الاصطناعي (SQL, Python, Power BI, Looker Studio)."
+                       data-en="Serving as an Academic Librarian at Badr University in Cairo with 4+ years of experience in descriptive cataloging of Arabic academic materials using MARC21, RDA, Dewey Decimal Classification (DDC), and Koha—delivering 29,023 bibliographic records at 98.86% accuracy at Dar Al-Manzomah and 10,000+ items at Egyptian Prime Vision, strengthened by Data Analytics, AI, and BI skills (SQL, Python, Power BI, Looker Studio).">
+                        أعمل كـ <span class="font-bold text-gold">Academic Librarian</span> في جامعة بدر بالقاهرة، بخبرة تتجاوز 4 سنوات في الفهرسة الوصفية للمواد الأكاديمية العربية وفق معايير <span class="font-semibold text-ivory">MARC21</span> و<span class="font-semibold text-ivory">RDA</span> وتصنيف ديوي العشري <span class="font-semibold text-ivory">DDC</span> ونظام <span class="font-semibold text-ivory">Koha</span>، مع <span class="text-gold font-bold">29,023</span> تسجيلة ببليوجرافية بدقة <span class="text-gold font-bold">98.86%</span> في دار المنظومة وأكثر من <span class="text-gold font-bold">10,000</span> مادة في <span class="font-semibold text-ivory">Egyptian Prime Vision</span>، معززة بمهارات تحليل البيانات والذكاء الاصطناعي (<span class="font-semibold text-ivory">SQL, Python, Power BI, Looker Studio</span>).
+                    </p>
+
+                    <!-- Primary Action Buttons -->
+                    <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3.5 pt-2">
+                        <a href="#contact"
+                           class="px-6 py-3.5 rounded-xl bg-gold hover:bg-gold-light text-obsidian font-bold text-sm transition-all flex items-center gap-2 shadow-gold-sm">
+                            <i class="fa-solid fa-address-book"></i>
+                            <span data-ar="بيانات التواصل المباشر" data-en="Contact Details">بيانات التواصل المباشر</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/mahmoud-nabil-164a20186/" target="_blank" rel="noopener noreferrer"
+                           class="px-5 py-3.5 rounded-xl bg-charcoal hover:bg-charcoalLight border border-white/15 hover:border-gold/50 text-ivory font-semibold text-sm transition-all flex items-center gap-2">
+                            <i class="fa-brands fa-linkedin text-gold text-base"></i>
+                            <span>LinkedIn</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Prominent Personal Portrait Showcase + Owner-Only Controls (5 Cols) -->
+                <div class="lg:col-span-5 flex flex-col items-center">
+                    <div id="portrait-dropzone"
+                         ondragover="handlePortraitDragOver(event)"
+                         ondragleave="handlePortraitDragLeave(event)"
+                         ondrop="handlePortraitDrop(event)"
+                         class="portrait-stage w-full max-w-[390px] rounded-3xl p-4 shadow-gold-lg relative">
+
+                        <!-- Portrait Image Wrapper (Click to Open Lightbox) -->
+                        <div onclick="openLightbox()"
+                             class="relative aspect-[4/5] w-full rounded-2xl overflow-hidden bg-charcoal cursor-pointer group border border-white/10"
+                             title="انقر لتكبير الصورة الشخصية">
+                            <img data-portrait-img
+                                 src="15e87e3d-8986-4456-a85b-d8f25c908b71_5.png"
+                                 onerror="handleImageFallback(this)"
+                                 alt="Mahmoud Nabil Mokhtar — Academic Librarian"
+                                 class="w-full h-full portrait-photo group-hover:scale-[1.03] transition-transform duration-500">
+
+                            <div class="absolute bottom-3 inset-x-3 px-3.5 py-2.5 rounded-xl bg-obsidian/90 backdrop-blur-md border border-gold/25 flex items-center justify-between gap-2">
+                                <div class="min-w-0">
+                                    <p class="text-[11px] text-gold font-semibold">Academic Librarian</p>
+                                    <p class="text-xs sm:text-sm font-bold text-ivory truncate" data-ar="جامعة بدر بالقاهرة" data-en="Badr University in Cairo">جامعة بدر بالقاهرة</p>
+                                </div>
+                                <span class="w-8 h-8 rounded-lg bg-gold/15 text-gold flex items-center justify-center flex-shrink-0">
+                                    <i class="fa-solid fa-expand text-xs"></i>
+                                </span>
+                            </div>
+                        </div>
+
+                        <!-- Owner-Only Photo Upload & Reset Controls -->
+                        <div id="owner-photo-controls" class="mt-3.5 space-y-2">
+                            <div class="flex items-center justify-between gap-2">
+                                <button type="button" onclick="triggerPhotoUpload()"
+                                        class="flex-1 py-2.5 px-3 rounded-xl bg-charcoalLight hover:bg-gold hover:text-obsidian border border-white/10 hover:border-gold text-xs font-bold text-ivory transition-all flex items-center justify-center gap-2">
+                                    <i class="fa-solid fa-image"></i>
+                                    <span data-ar="رفع / تغيير الصورة (المالك)" data-en="Upload / Replace (Owner)">رفع / تغيير الصورة (المالك)</span>
+                                </button>
+                                <button type="button" onclick="resetPhotoToDefault()"
+                                        class="py-2.5 px-3.5 rounded-xl bg-obsidian hover:bg-charcoalLight border border-white/10 hover:border-gold/40 text-xs font-semibold text-muted hover:text-gold transition-all flex items-center gap-1.5"
+                                        title="Reset to default photo">
+                                    <i class="fa-solid fa-rotate-left"></i>
+                                    <span data-ar="استعادة" data-en="Reset">استعادة</span>
+                                </button>
+                            </div>
+                            <p class="text-[11px] text-center text-muted"
+                               data-ar="إدارة الصورة متاحة للمالك فقط ويمكن قفلها من الشريط العلوي لعرض الزوار"
+                               data-en="Photo management is restricted to the owner and can be locked from the header">
+                                إدارة الصورة متاحة للمالك فقط ويمكن قفلها من الشريط العلوي لعرض الزوار
+                            </p>
+                        </div>
+
+                        <!-- Visitor Locked Badge (Shown when Owner Mode is locked) -->
+                        <div id="visitor-photo-badge" class="hidden mt-3.5 py-2 px-3 rounded-xl bg-obsidian/80 border border-white/[0.06] text-center text-xs text-muted">
+                            <i class="fa-solid fa-lock text-gold ml-1"></i>
+                            <span data-ar="وضع عرض الزوار — انقر على الصورة للتكبير" data-en="Visitor View — Click photo to expand">وضع عرض الزوار — انقر على الصورة للتكبير</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal for Personal Portrait -->
+    <div id="portrait-lightbox" onclick="closeLightbox()" class="fixed inset-0 z-50 hidden bg-obsidian/95 backdrop-blur-xl flex items-center justify-center p-4">
+        <div onclick="event.stopPropagation()" class="relative max-w-lg w-full rounded-3xl overflow-hidden bg-charcoal border border-gold/45 shadow-gold-lg">
+            <button type="button" onclick="closeLightbox()"
+                    class="absolute top-3.5 left-3.5 z-10 w-10 h-10 rounded-full bg-obsidian/85 hover:bg-gold text-ivory hover:text-obsidian border border-white/15 flex items-center justify-center transition-all"
+                    aria-label="Close Lightbox">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <img data-portrait-img
+                 src="15e87e3d-8986-4456-a85b-d8f25c908b71_5.png"
+                 onerror="handleImageFallback(this)"
+                 alt="Mahmoud Nabil Mokhtar — Academic Librarian"
+                 class="w-full max-h-[78vh] object-contain bg-obsidian">
+            <div class="p-4 bg-obsidian border-t border-white/10 flex items-center justify-between gap-3">
+                <div>
+                    <p class="font-bold text-sm text-ivory" data-ar="محمود نبيل مختار عبد الرحمن" data-en="Mahmoud Nabil Mokhtar Abdulrahman">محمود نبيل مختار عبد الرحمن</p>
+                    <p class="text-xs text-gold">Academic Librarian — <span data-ar="جامعة بدر بالقاهرة" data-en="Badr University in Cairo">جامعة بدر بالقاهرة</span></p>
+                </div>
+                <button type="button" id="lightbox-upload-btn" onclick="triggerPhotoUpload()" class="px-3.5 py-2 rounded-xl bg-gold text-obsidian text-xs font-bold hover:bg-gold-light transition-colors">
+                    <span data-ar="تغيير الصورة" data-en="Change">تغيير الصورة</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Highlights Strip -->
+    <section class="py-10 bg-charcoal/80 border-y border-white/[0.07]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-5">
+                <div class="luxury-panel p-5 rounded-2xl text-center">
+                    <p class="text-2xl sm:text-3xl font-extrabold text-ivory">29,023</p>
+                    <p class="text-xs sm:text-sm text-muted mt-1" data-ar="تسجيلة ببليوجرافية (MARC21 / Koha)" data-en="Bibliographic Records (MARC21 / Koha)">تسجيلة ببليوجرافية (MARC21 / Koha)</p>
+                </div>
+                <div class="luxury-panel p-5 rounded-2xl text-center">
+                    <p class="text-2xl sm:text-3xl font-extrabold gold-text">98.86%</p>
+                    <p class="text-xs sm:text-sm text-muted mt-1" data-ar="دقة الفهرسة وضبط الجودة" data-en="Cataloging Accuracy Rate">دقة الفهرسة وضبط الجودة</p>
+                </div>
+                <div class="luxury-panel p-5 rounded-2xl text-center">
+                    <p class="text-2xl sm:text-3xl font-extrabold text-ivory">10,000+</p>
+                    <p class="text-xs sm:text-sm text-muted mt-1" data-ar="مادة مفهرسة في Egyptian Prime Vision" data-en="Items Cataloged at Egyptian Prime Vision">مادة مفهرسة في Egyptian Prime Vision</p>
+                </div>
+                <div class="luxury-panel p-5 rounded-2xl text-center">
+                    <p class="text-2xl sm:text-3xl font-extrabold gold-text" data-ar="المركز الأول" data-en="1st Place">المركز الأول</p>
+                    <p class="text-xs sm:text-sm text-muted mt-1" data-ar="مشروع التخرج — جامعة حلوان (5 سنوات)" data-en="Graduation Project — Helwan Univ. (5 Yrs)">مشروع التخرج — جامعة حلوان (5 سنوات)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Summary & Academic Degree Section -->
+    <section id="summary" class="py-16 lg:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start reveal-item">
+                <div class="lg:col-span-7 space-y-5">
+                    <span class="inline-block text-xs font-bold uppercase tracking-wider text-gold"
+                          data-ar="الملخص المهني والمؤهل الأكاديمي" data-en="Professional Summary & Degree">الملخص المهني والمؤهل الأكاديمي</span>
+                    <h2 class="text-2xl sm:text-4xl font-extrabold text-ivory leading-snug"
+                        data-ar="Academic Librarian — تنظيم المعلومات، الفهرسة الوصفية، وتحليل البيانات"
+                        data-en="Academic Librarian — Information Organization, Cataloging & Data Analytics">
+                        Academic Librarian — تنظيم المعلومات، الفهرسة الوصفية، وتحليل البيانات
+                    </h2>
+                    <p class="text-muted text-sm sm:text-base leading-relaxed"
+                       data-ar="أعمل كـ Academic Librarian في جامعة بدر بالقاهرة، بخبرة تتجاوز 4 سنوات في الفهرسة الوصفية للمواد الأكاديمية العربية وتنظيم المقتنيات وتقديم خدمات المعلومات للطلاب وأعضاء هيئة التدريس والباحثين، مع إجادة معايير MARC21 وRDA وتصنيف ديوي العشري (DDC) والأنظمة الآلية المتكاملة (ILS) مثل Koha."
+                       data-en="Serving as an Academic Librarian at Badr University in Cairo with 4+ years of experience in descriptive cataloging of Arabic academic materials, collection organization, and research/information services, proficient in MARC21, RDA, Dewey Decimal Classification (DDC), and Integrated Library Systems (ILS) such as Koha.">
+                        أعمل كـ <span class="font-bold text-gold">Academic Librarian</span> في جامعة بدر بالقاهرة، بخبرة تتجاوز 4 سنوات في الفهرسة الوصفية للمواد الأكاديمية العربية وتنظيم المقتنيات وتقديم خدمات المعلومات للطلاب وأعضاء هيئة التدريس والباحثين، مع إجادة معايير <span class="font-semibold text-ivory">MARC21</span> و<span class="font-semibold text-ivory">RDA</span> وتصنيف ديوي العشري (<span class="font-semibold text-ivory">DDC</span>) والأنظمة الآلية المتكاملة (<span class="font-semibold text-ivory">ILS</span>) مثل <span class="font-semibold text-ivory">Koha</span>.
+                    </p>
+                    <p class="text-muted text-sm sm:text-base leading-relaxed"
+                       data-ar="إلى جانب خبرتي الببليوجرافية في دار المنظومة وEgyptian Prime Vision، قمت بتعزيز مسيرتي بدبلومات وشهادات متخصصة في تحليل البيانات وذكاء الأعمال والذكاء الاصطناعي من IBM وGoogle وTech Mind وALZAD EduX، بالإضافة إلى دبلومة الجرافيكس من مكتبة مصر العامة."
+                       data-en="Alongside my cataloging experience at Dar Al-Manzomah and Egyptian Prime Vision, I strengthened my profile with specialized diplomas and certifications in Data Analytics, Business Intelligence, and AI from IBM, Google, Tech Mind, and ALZAD EduX, in addition to the Graphics Diploma from Egypt Public Library.">
+                        إلى جانب خبرتي الببليوجرافية في دار المنظومة و<span class="font-semibold text-ivory">Egyptian Prime Vision</span>، قمت بتعزيز مسيرتي بدبلومات وشهادات متخصصة في تحليل البيانات وذكاء الأعمال والذكاء الاصطناعي من <span class="font-semibold text-ivory">IBM</span> و<span class="font-semibold text-ivory">Google</span> و<span class="font-semibold text-ivory">Tech Mind</span> و<span class="font-semibold text-ivory">ALZAD EduX</span>، بالإضافة إلى دبلومة الجرافيكس من <span class="font-semibold text-ivory">مكتبة مصر العامة</span>.
+                    </p>
+                </div>
+
+                <!-- Academic Degree & Languages Cards (5 Cols) -->
+                <div class="lg:col-span-5 space-y-5">
+                    <div class="luxury-panel p-6 sm:p-7 rounded-3xl space-y-3.5">
+                        <div class="flex items-center justify-between gap-3">
+                            <div>
+                                <span class="text-xs font-bold text-gold block" data-ar="المؤهل الجامعي" data-en="Academic Degree">المؤهل الجامعي</span>
+                                <h3 class="text-lg sm:text-xl font-extrabold text-ivory mt-0.5"
+                                    data-ar="ليسانس الآداب في المكتبات والمعلومات"
+                                    data-en="BA in Library & Information Science">ليسانس الآداب في المكتبات والمعلومات</h3>
+                            </div>
+                            <div class="w-11 h-11 rounded-2xl bg-gold/15 border border-gold/35 text-gold flex items-center justify-center text-lg flex-shrink-0">
+                                <i class="fa-solid fa-graduation-cap"></i>
+                            </div>
+                        </div>
+                        <p class="text-sm font-bold text-ivory/90"
+                           data-ar="كلية الآداب — جامعة حلوان"
+                           data-en="Faculty of Arts — Helwan University">كلية الآداب — جامعة حلوان</p>
+                        <p class="text-xs sm:text-sm text-muted leading-relaxed"
+                           data-ar="التقدير العام: جيد جداً • المركز الأول في مشروع التخرج على مستوى 4 سنوات أكاديمية • المساهمة في حصر وتنظيم الإنتاج الفكري للكلية بجامعة حلوان"
+                           data-en="Grade: Very Good • 1st Place in Graduation Project across 4 academic years • Contributed to inventorying & organizing faculty intellectual output at Helwan University">
+                            التقدير العام: <span class="font-bold text-ivory">جيد جداً</span> • <span class="font-bold text-gold">المركز الأول في مشروع التخرج على مستوى 4 سنوات أكاديمية</span> • المساهمة في حصر وتنظيم الإنتاج الفكري للكلية بجامعة حلوان
+                        </p>
+                    </div>
+
+                    <!-- Languages Card -->
+                    <div class="luxury-panel p-6 rounded-3xl space-y-4">
+                        <div class="flex items-center justify-between">
+                            <h3 class="text-base sm:text-lg font-extrabold text-ivory" data-ar="اللغات" data-en="Languages">اللغات</h3>
+                            <span class="w-9 h-9 rounded-xl bg-gold/15 border border-gold/30 text-gold flex items-center justify-center text-xs font-extrabold">A/ع</span>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                            <div class="p-4 rounded-2xl bg-obsidian/90 border border-white/[0.07]">
+                                <p class="text-xs text-muted" data-ar="العربية" data-en="Arabic">العربية</p>
+                                <p class="text-sm sm:text-base font-extrabold text-ivory mt-1" data-ar="اللغة الأم (Native)" data-en="اللغة الأم (Native)">اللغة الأم (Native)</p>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-obsidian/90 border border-white/[0.07]">
+                                <p class="text-xs text-muted" data-ar="الإنجليزية" data-en="English">الإنجليزية</p>
+                                <p class="text-sm sm:text-base font-extrabold text-ivory mt-1" data-ar="جيد (Good)" data-en="جيد (Good)">جيد (Good)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Timeline Section -->
+    <section id="experience" class="py-16 lg:py-24 bg-charcoal/55 border-y border-white/[0.06]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-2xl mb-12 reveal-item">
+                <span class="inline-block text-xs font-bold uppercase tracking-wider text-gold"
+                      data-ar="المسيرة المهنية والتدريب الأكاديمي" data-en="Career & Academic Training">المسيرة المهنية والتدريب الأكاديمي</span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-ivory mt-2"
+                    data-ar="الخبرات العملية والتدريب الميداني" data-en="Work Experience & Field Training">
+                    الخبرات العملية والتدريب الميداني
+                </h2>
+            </div>
+
+            <div class="space-y-6">
+                <!-- Role 1: Badr University in Cairo -->
+                <article class="luxury-panel p-6 sm:p-8 rounded-3xl reveal-item">
+                    <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-2 pb-4 border-b border-white/[0.07]">
+                        <div>
+                            <h3 class="text-xl font-extrabold text-ivory">Academic Librarian</h3>
+                            <p class="text-sm font-bold text-gold mt-0.5" data-ar="مكتبة جامعة بدر بالقاهرة (BUC)" data-en="Badr University in Cairo Library (BUC)">مكتبة جامعة بدر بالقاهرة (BUC)</p>
+                        </div>
+                        <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-gold/15 border border-gold/35 text-xs font-bold text-gold w-fit">
+                            <i class="fa-regular fa-calendar"></i>
+                            <span data-ar="نوفمبر 2026 — الحالي" data-en="Nov 2026 — Present">نوفمبر 2026 — الحالي</span>
+                        </span>
+                    </div>
+                    <ul class="mt-4 space-y-2.5 text-sm text-muted leading-relaxed list-disc pr-5 ltr:list-disc ltr:pl-5 ltr:pr-0">
+                        <li data-ar="إدارة وتنظيم المقتنيات الأكاديمية والمراجع العلمية ودعم خدمات المعلومات للطلاب وأعضاء هيئة التدريس والباحثين داخل جامعة بدر بالقاهرة."
+                            data-en="Managing and organizing academic collections and reference resources while supporting information and research services for students and faculty at Badr University in Cairo.">
+                            إدارة وتنظيم المقتنيات الأكاديمية والمراجع العلمية ودعم خدمات المعلومات للطلاب وأعضاء هيئة التدريس والباحثين داخل جامعة بدر بالقاهرة.
+                        </li>
+                        <li data-ar="تطبيق معايير الفهرسة الوصفية وتصنيف ديوي العشري (DDC) وضبط جودة البيانات الببليوجرافية لضمان سهولة الاسترجاع والوصول."
+                            data-en="Applying descriptive cataloging standards, Dewey Decimal Classification (DDC), and bibliographic metadata quality control to ensure accurate discovery and retrieval.">
+                            تطبيق معايير الفهرسة الوصفية وتصنيف ديوي العشري (<span class="text-ivory font-semibold">DDC</span>) وضبط جودة البيانات الببليوجرافية لضمان سهولة الاسترجاع والوصول.
+                        </li>
+                    </ul>
+                </article>
+
+                <!-- Role 2: Dar Al-Manzomah -->
+                <article class="luxury-panel p-6 sm:p-8 rounded-3xl reveal-item">
+                    <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-2 pb-4 border-b border-white/[0.07]">
+                        <div>
+                            <h3 class="text-xl font-extrabold text-ivory" data-ar="أخصائي فهرسة وتكشيف (Indexing & Cataloging Specialist)" data-en="Indexing & Cataloging Specialist">أخصائي فهرسة وتكشيف (Indexing & Cataloging Specialist)</h3>
+                            <p class="text-sm font-bold text-gold mt-0.5" data-ar="دار المنظومة (Dar Al-Manzomah)" data-en="Dar Al-Manzomah">دار المنظومة (Dar Al-Manzomah)</p>
+                        </div>
+                        <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-obsidian border border-white/10 text-xs font-bold text-ivory w-fit">
+                            <i class="fa-regular fa-calendar text-gold"></i>
+                            <span data-ar="يونيو 2022 — أكتوبر 2026" data-en="Jun 2022 — Oct 2026">يونيو 2022 — أكتوبر 2026</span>
+                        </span>
+                    </div>
+                    <ul class="mt-4 space-y-2.5 text-sm text-muted leading-relaxed list-disc pr-5 ltr:list-disc ltr:pl-5 ltr:pr-0">
+                        <li data-ar="إعداد وإدخال 29,023 تسجيلة ببليوجرافية دقيقة للمواد الأكاديمية العربية وفق معايير MARC21 وRDA وتصنيف ديوي العشري (DDC) ونظام Koha."
+                            data-en="Created and curated 29,023 accurate bibliographic records for Arabic academic resources following MARC21, RDA, DDC, and Koha workflows.">
+                            إعداد وإدخال <span class="text-gold font-bold">29,023</span> تسجيلة ببليوجرافية دقيقة للمواد الأكاديمية العربية وفق معايير <span class="text-ivory font-semibold">MARC21</span> و<span class="text-ivory font-semibold">RDA</span> وتصنيف ديوي العشري (<span class="text-ivory font-semibold">DDC</span>) ونظام <span class="text-ivory font-semibold">Koha</span>.
+                        </li>
+                        <li data-ar="تحقيق نسبة دقة بلغت 98.86% في الفهرسة والمراجعة وضبط الجودة وتوحيد رؤوس الموضوعات والبيانات الوصفية."
+                            data-en="Maintained a 98.86% cataloging and metadata quality assurance accuracy rate across large-scale indexing batches.">
+                            تحقيق نسبة دقة بلغت <span class="text-gold font-bold">98.86%</span> في الفهرسة والمراجعة وضبط الجودة وتوحيد رؤوس الموضوعات والبيانات الوصفية.
+                        </li>
+                        <li data-ar="صياغة الكلمات المفتاحية الداعمة لـ SEO، والتحقق من الانتماء المؤسسي، وضبط الإملاء العربي للأبحاث والعناوين الأكاديمية العربية والإنجليزية والفرنسية."
+                            data-en="Curated SEO-friendly keywords, verified institutional affiliations, and enforced Arabic orthography across Arabic, English, and French scholarly titles.">
+                            صياغة الكلمات المفتاحية الداعمة لـ <span class="text-ivory font-semibold">SEO</span>، والتحقق من الانتماء المؤسسي، وضبط الإملاء العربي للأبحاث والعناوين الأكاديمية العربية والإنجليزية والفرنسية.
+                        </li>
+                    </ul>
+                </article>
+
+                <!-- Role 3: Egyptian Prime Vision -->
+                <article class="luxury-panel p-6 sm:p-8 rounded-3xl reveal-item">
+                    <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-2 pb-4 border-b border-white/[0.07]">
+                        <div>
+                            <h3 class="text-xl font-extrabold text-ivory" data-ar="مفهرس مواد علمية وأكاديمية (Cataloger)" data-en="Cataloger">مفهرس مواد علمية وأكاديمية (Cataloger)</h3>
+                            <p class="text-sm font-bold text-gold mt-0.5">Egyptian Prime Vision</p>
+                        </div>
+                        <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-obsidian border border-white/10 text-xs font-bold text-ivory w-fit">
+                            <i class="fa-regular fa-calendar text-gold"></i>
+                            <span>2020 — 2021</span>
+                        </span>
+                    </div>
+                    <ul class="mt-4 space-y-2.5 text-sm text-muted leading-relaxed list-disc pr-5 ltr:list-disc ltr:pl-5 ltr:pr-0">
+                        <li data-ar="فهرسة وتوصيف أكثر من 10,000 مادة علمية وأكاديمية وتنظيم بياناتها الوصفية وفق المعايير المعتمدة."
+                            data-en="Cataloged and structured metadata for 10,000+ scientific and academic items according to established cataloging standards.">
+                            فهرسة وتوصيف أكثر من <span class="text-gold font-bold">10,000</span> مادة علمية وأكاديمية وتنظيم بياناتها الوصفية وفق المعايير المعتمدة.
+                        </li>
+                    </ul>
+                </article>
+
+                <!-- Field Training Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-5 pt-2 reveal-item">
+                    <div class="luxury-panel p-6 rounded-2xl space-y-2">
+                        <div class="w-10 h-10 rounded-xl bg-gold/15 text-gold flex items-center justify-center">
+                            <i class="fa-solid fa-scale-balanced"></i>
+                        </div>
+                        <h4 class="font-bold text-base text-ivory" data-ar="مكتبة وزارة العدل" data-en="Ministry of Justice Library">مكتبة وزارة العدل</h4>
+                        <p class="text-xs sm:text-sm text-muted leading-relaxed"
+                           data-ar="تدريب عملي متخصص على نظام إدارة المكتبات Koha ومعيار التسجيل الببليوجرافي MARC21."
+                           data-en="Hands-on library training covering Koha Integrated Library System and MARC21 bibliographic formatting.">
+                            تدريب عملي متخصص على نظام إدارة المكتبات <span class="text-ivory font-semibold">Koha</span> ومعيار التسجيل الببليوجرافي <span class="text-ivory font-semibold">MARC21</span>.
+                        </p>
+                    </div>
+
+                    <div class="luxury-panel p-6 rounded-2xl space-y-2">
+                        <div class="w-10 h-10 rounded-xl bg-gold/15 text-gold flex items-center justify-center">
+                            <i class="fa-solid fa-book-open-reader"></i>
+                        </div>
+                        <h4 class="font-bold text-base text-ivory" data-ar="مكتبة مصر العامة" data-en="Egypt Public Library">مكتبة مصر العامة</h4>
+                        <p class="text-xs sm:text-sm text-muted leading-relaxed"
+                           data-ar="تدريب ميداني في تنظيم المقتنيات وخدمات المستفيدين والأنشطة الثقافية والمعلوماتية."
+                           data-en="Field training in collection organization, patron services, and information/cultural programs.">
+                            تدريب ميداني في تنظيم المقتنيات وخدمات المستفيدين والأنشطة الثقافية والمعلوماتية.
+                        </p>
+                    </div>
+
+                    <div class="luxury-panel p-6 rounded-2xl space-y-2">
+                        <div class="w-10 h-10 rounded-xl bg-gold/15 text-gold flex items-center justify-center">
+                            <i class="fa-solid fa-music"></i>
+                        </div>
+                        <h4 class="font-bold text-base text-ivory" data-ar="مكتبة الموسيقى — جامعة حلوان" data-en="Music Library — Helwan University">مكتبة الموسيقى — جامعة حلوان</h4>
+                        <p class="text-xs sm:text-sm text-muted leading-relaxed"
+                           data-ar="تدريب متخصص على التعامل مع المقتنيات المتخصصة والمواد السمعية والموسيقية وفهرستها."
+                           data-en="Specialized training handling and cataloging specialized collections and music/audio resources.">
+                            تدريب متخصص على التعامل مع المقتنيات المتخصصة والمواد السمعية والموسيقية وفهرستها.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Key Achievements from CV -->
+                <div class="luxury-panel p-6 sm:p-8 rounded-3xl space-y-4 pt-6 reveal-item">
+                    <div class="flex items-center gap-3">
+                        <span class="w-11 h-11 rounded-2xl bg-gold/15 border border-gold/35 text-gold flex items-center justify-center text-lg">
+                            <i class="fa-solid fa-trophy"></i>
+                        </span>
+                        <div>
+                            <span class="text-xs font-bold text-gold block" data-ar="إنجازات موثقة من السيرة الذاتية" data-en="Key Achievements">إنجازات موثقة من السيرة الذاتية</span>
+                            <h3 class="text-xl font-extrabold text-ivory" data-ar="أبرز الإنجازات الأكاديمية والمهنية" data-en="Academic & Professional Achievements">أبرز الإنجازات الأكاديمية والمهنية</h3>
+                        </div>
+                    </div>
+                    <ul class="space-y-2.5 text-sm text-muted leading-relaxed list-disc pr-5 ltr:list-disc ltr:pl-5 ltr:pr-0">
+                        <li data-ar="الحصول على المركز الأول في مشروع التخرج على مستوى طلاب المكتبات والمعلومات خلال أربع سنوات أكاديمية."
+                            data-en="Ranked 1st in the graduation project among Library & Information students over four academic years.">
+                            الحصول على <span class="text-gold font-bold">المركز الأول</span> في مشروع التخرج على مستوى طلاب المكتبات والمعلومات خلال أربع سنوات أكاديمية.
+                        </li>
+                        <li data-ar="المساهمة في حصر وتنظيم الإنتاج الفكري لأعضاء هيئة التدريس بجامعة حلوان."
+                            data-en="Contributed to the inventory and organization of faculty intellectual production at Helwan University.">
+                            المساهمة في حصر وتنظيم الإنتاج الفكري لأعضاء هيئة التدريس بجامعة حلوان.
+                        </li>
+                        <li data-ar="تحقيق المركز الأول في مشروع يركز على تطوير تطبيقات التوعية والإرشاد الصحي للأطفال."
+                            data-en="Achieved 1st place in a project focused on developing health guidance applications for children.">
+                            تحقيق <span class="text-gold font-bold">المركز الأول</span> في مشروع يركز على تطوير تطبيقات التوعية والإرشاد الصحي للأطفال.
+                        </li>
+                        <li data-ar="رفع دقة الفهرسة وتقليل التناقضات الببليوجرافية من خلال ممارسات ضبط جودة متسقة."
+                            data-en="Improved cataloguing accuracy and reduced bibliographic inconsistencies through consistent quality control practices.">
+                            رفع دقة الفهرسة وتقليل التناقضات الببليوجرافية من خلال ممارسات ضبط جودة متسقة.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills & Qualifications Section -->
+    <section id="qualifications" class="py-16 lg:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-2xl mb-12 reveal-item">
+                <span class="inline-block text-xs font-bold uppercase tracking-wider text-gold"
+                      data-ar="القدرات التقنية والمهنية" data-en="Technical & Domain Capabilities">القدرات التقنية والمهنية</span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-ivory mt-2"
+                    data-ar="المهارات والمؤهلات" data-en="Skills & Qualifications">
+                    المهارات والمؤهلات
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 reveal-item">
+                <!-- Technical Skills -->
+                <div class="luxury-panel p-6 sm:p-7 rounded-3xl space-y-4">
+                    <div class="flex items-center gap-3">
+                        <span class="w-11 h-11 rounded-2xl bg-gold/15 text-gold flex items-center justify-center text-lg">
+                            <i class="fa-solid fa-layer-group"></i>
+                        </span>
+                        <h3 class="text-lg font-extrabold text-ivory" data-ar="المهارات التقنية (Technical Skills)" data-en="Technical Skills">المهارات التقنية (Technical Skills)</h3>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1.5 rounded-xl bg-obsidian border border-white/10 text-xs font-semibold text-ivory">MARC21 Cataloguing</span>
+                        <span class="px-3 py-1.5 rounded-xl bg-obsidian border border-white/10 text-xs font-semibold text-ivory">Koha Library System</span>
+                        <span class="px-3 py-1.5 rounded-xl bg-obsidian border border-white/10 text-xs font-semibold text-ivory">Dewey Decimal Classification (DDC)</span>
+                        <span class="px-3 py-1.5 rounded-xl bg-obsidian border border-white/10 text-xs font-semibold text-ivory">Bibliographic Data Management</span>
+                        <span class="px-3 py-1.5 rounded-xl bg-obsidian border border-white/10 text-xs font-semibold text-ivory">Metadata Standards & Quality Control</span>
+                        <span class="px-3 py-1.5 rounded-xl bg-obsidian border border-white/10 text-xs font-semibold text-ivory">Collection Development & Information Architecture</span>
+                        <span class="px-3 py-1.5 rounded-xl bg-obsidian border border-white/10 text-xs font-semibold text-ivory">Data Analysis & Business Intelligence (SQL, Python, Power BI, Looker Studio)</span>
+                    </div>
+                </div>
+
+                <!-- Soft Skills -->
+                <div class="luxury-panel p-6 sm:p-7 rounded-3xl space-y-4">
+                    <div class="flex items-center gap-3">
+                        <span class="w-11 h-11 rounded-2xl bg-gold/15 text-gold flex items-center justify-center text-lg">
+                            <i class="fa-solid fa-users-gear"></i>
+                        </span>
+                        <h3 class="text-lg font-extrabold text-ivory" data-ar="المهارات الشخصية (Soft Skills)" data-en="Soft Skills">المهارات الشخصية (Soft Skills)</h3>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1.5 rounded-xl bg-obsidian border border-white/10 text-xs font-semibold text-ivory">Attention to Detail & Accuracy</span>
+                        <span class="px-3 py-1.5 rounded-xl bg-obsidian border border-white/10 text-xs font-semibold text-ivory">Time Management & Multitasking</span>
+                        <span class="px-3 py-1.5 rounded-xl bg-obsidian border border-white/10 text-xs font-semibold text-ivory">Cross-functional Teamwork</span>
+                        <span class="px-3 py-1.5 rounded-xl bg-obsidian border border-white/10 text-xs font-semibold text-ivory">Problem Solving</span>
+                        <span class="px-3 py-1.5 rounded-xl bg-obsidian border border-white/10 text-xs font-semibold text-ivory">Organizational Skills</span>
+                        <span class="px-3 py-1.5 rounded-xl bg-obsidian border border-white/10 text-xs font-semibold text-ivory">Communication Skills</span>
+                    </div>
+                </div>
+
+                <!-- Computer Skills -->
+                <div class="luxury-panel p-6 sm:p-7 rounded-3xl space-y-4">
+                    <div class="flex items-center gap-3">
+                        <span class="w-11 h-11 rounded-2xl bg-gold/15 text-gold flex items-center justify-center text-lg">
+                            <i class="fa-solid fa-desktop"></i>
+                        </span>
+                        <h3 class="text-lg font-extrabold text-ivory" data-ar="مهارات الحاسب (Computer Skills)" data-en="Computer Skills">مهارات الحاسب (Computer Skills)</h3>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1.5 rounded-xl bg-obsidian border border-white/10 text-xs font-semibold text-ivory">Microsoft Word</span>
+                        <span class="px-3 py-1.5 rounded-xl bg-obsidian border border-white/10 text-xs font-semibold text-ivory">Microsoft Excel</span>
+                        <span class="px-3 py-1.5 rounded-xl bg-obsidian border border-white/10 text-xs font-semibold text-ivory">Microsoft PowerPoint</span>
+                        <span class="px-3 py-1.5 rounded-xl bg-obsidian border border-white/10 text-xs font-semibold text-ivory">Koha System</span>
+                        <span class="px-3 py-1.5 rounded-xl bg-obsidian border border-white/10 text-xs font-semibold text-ivory">Data Entry Systems</span>
+                        <span class="px-3 py-1.5 rounded-xl bg-obsidian border border-white/10 text-xs font-semibold text-ivory">Adobe InDesign & Premiere Pro</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications & Training Section -->
+    <section id="certifications" class="py-16 lg:py-24 bg-charcoal/55 border-y border-white/[0.06]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-2xl mb-12 reveal-item">
+                <span class="inline-block text-xs font-bold uppercase tracking-wider text-gold"
+                      data-ar="التطوير المهني المستمر" data-en="Continuous Professional Development">التطوير المهني المستمر</span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-ivory mt-2"
+                    data-ar="الدورات والشهادات المعتمدة" data-en="Training & Certifications">
+                    الدورات والشهادات المعتمدة
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 reveal-item">
+                <div class="luxury-panel p-6 rounded-3xl space-y-2">
+                    <span class="inline-block px-3 py-1 rounded-full bg-gold/15 text-gold text-xs font-bold">IBM (Coursera) • August 2026</span>
+                    <h3 class="text-base font-extrabold text-ivory">Introduction to Data Analytics</h3>
+                    <p class="text-xs text-muted leading-relaxed" data-ar="مقدمة في تحليل البيانات وإعداد البيانات وأدوات ذكاء الأعمال." data-en="Foundational analytics workflows, data preparation, and business intelligence tools.">مقدمة في تحليل البيانات وإعداد البيانات وأدوات ذكاء الأعمال.</p>
+                </div>
+
+                <div class="luxury-panel p-6 rounded-3xl space-y-2">
+                    <span class="inline-block px-3 py-1 rounded-full bg-gold/15 text-gold text-xs font-bold">Google (Coursera) • August 2026</span>
+                    <h3 class="text-base font-extrabold text-ivory">AI Fundamentals</h3>
+                    <p class="text-xs text-muted leading-relaxed" data-ar="أساسيات الذكاء الاصطناعي وتطبيقاته العملية." data-en="Core artificial intelligence principles and practical applications.">أساسيات الذكاء الاصطناعي وتطبيقاته العملية.</p>
+                </div>
+
+                <div class="luxury-panel p-6 rounded-3xl space-y-2">
+                    <span class="inline-block px-3 py-1 rounded-full bg-gold/15 text-gold text-xs font-bold">ALZAD EduX • June – July 2026</span>
+                    <h3 class="text-base font-extrabold text-ivory">Google Data Analytics: From Ask to Act</h3>
+                    <p class="text-xs text-muted leading-relaxed" data-ar="ورشة عمل احترافية في تحليل البيانات من طرح الأسئلة إلى اتخاذ القرار." data-en="Professional workshop covering data analytics from problem framing to actionable decisions.">ورشة عمل احترافية في تحليل البيانات من طرح الأسئلة إلى اتخاذ القرار.</p>
+                </div>
+
+                <div class="luxury-panel p-6 rounded-3xl space-y-2">
+                    <span class="inline-block px-3 py-1 rounded-full bg-gold/15 text-gold text-xs font-bold">Tech Mind (80 hrs) • October 2025</span>
+                    <h3 class="text-base font-extrabold text-ivory">Data Analysis & Business Intelligence Diploma</h3>
+                    <p class="text-xs text-muted leading-relaxed">Excel, Looker Studio, Power BI, SQL, Python (Pandas, Matplotlib, Seaborn).</p>
+                </div>
+
+                <div class="luxury-panel p-6 rounded-3xl space-y-2">
+                    <span class="inline-block px-3 py-1 rounded-full bg-gold/15 text-gold text-xs font-bold">Egypt Public Library • Nov 2023 – Jan 2024</span>
+                    <h3 class="text-base font-extrabold text-ivory">Graphics Diploma</h3>
+                    <p class="text-xs text-muted leading-relaxed">Photoshop, Illustrator, InDesign.</p>
+                </div>
+
+                <div class="luxury-panel p-6 rounded-3xl space-y-2">
+                    <span class="inline-block px-3 py-1 rounded-full bg-gold/15 text-gold text-xs font-bold">Egypt Public Library • Jun – Nov 2018</span>
+                    <h3 class="text-base font-extrabold text-ivory">Training Program — Egypt Public Library</h3>
+                    <p class="text-xs text-muted leading-relaxed" data-ar="برنامج تدريبي شامل في أعمال المكتبات وتنظيم المقتنيات." data-en="Comprehensive library operations and collection organization training program.">برنامج تدريبي شامل في أعمال المكتبات وتنظيم المقتنيات.</p>
+                </div>
+
+                <div class="luxury-panel p-6 rounded-3xl space-y-2">
+                    <span class="inline-block px-3 py-1 rounded-full bg-gold/15 text-gold text-xs font-bold">Ministry of Justice Library • Mar – Jul 2019</span>
+                    <h3 class="text-base font-extrabold text-ivory">Training — Ministry of Justice Library</h3>
+                    <p class="text-xs text-muted leading-relaxed">Koha System & MARC21.</p>
+                </div>
+
+                <div class="luxury-panel p-6 rounded-3xl space-y-2">
+                    <span class="inline-block px-3 py-1 rounded-full bg-gold/15 text-gold text-xs font-bold">Global Access • July 2019</span>
+                    <h3 class="text-base font-extrabold text-ivory">Dewey Decimal Classification Course</h3>
+                    <p class="text-xs text-muted leading-relaxed" data-ar="دورة متخصصة في تطبيق قواعد وأقسام تصنيف ديوي العشري." data-en="Specialized course in applying Dewey Decimal Classification schedules and rules.">دورة متخصصة في تطبيق قواعد وأقسام تصنيف ديوي العشري.</p>
+                </div>
+
+                <div class="luxury-panel p-6 rounded-3xl space-y-2">
+                    <span class="inline-block px-3 py-1 rounded-full bg-gold/15 text-gold text-xs font-bold">Egypt Public Library • Aug – Sep 2019</span>
+                    <h3 class="text-base font-extrabold text-ivory">Librarian Initiative Programs</h3>
+                    <p class="text-xs text-muted leading-relaxed">Vocational Rehabilitation, Performance Evaluation & Quality Systems, Digital Libraries & Virtual Reality, Creativity & Library Management.</p>
+                </div>
+
+                <div class="luxury-panel p-6 rounded-3xl space-y-2">
+                    <span class="inline-block px-3 py-1 rounded-full bg-gold/15 text-gold text-xs font-bold">Global Access • November 2019</span>
+                    <h3 class="text-base font-extrabold text-ivory">Collection Development Workshop</h3>
+                    <p class="text-xs text-muted leading-relaxed" data-ar="ورشة عمل في تنمية المقتنيات وتقييم مصادر المعلومات." data-en="Workshop on library collection development and information resource evaluation.">ورشة عمل في تنمية المقتنيات وتقييم مصادر المعلومات.</p>
+                </div>
+
+                <div class="luxury-panel p-6 rounded-3xl space-y-2">
+                    <span class="inline-block px-3 py-1 rounded-full bg-gold/15 text-gold text-xs font-bold">Arabic Union Catalog • May 2020</span>
+                    <h3 class="text-base font-extrabold text-ivory">Webinar: Launching the Arab Creators Initiative</h3>
+                    <p class="text-xs text-muted leading-relaxed" data-ar="ندوة إطلاق مبادرة المبدعين العرب عبر الفهرس العربي الموحد." data-en="Webinar on launching the Arab Creators Initiative via the Arabic Union Catalog.">ندوة إطلاق مبادرة المبدعين العرب عبر الفهرس العربي الموحد.</p>
+                </div>
+
+                <div class="luxury-panel p-6 rounded-3xl space-y-2">
+                    <span class="inline-block px-3 py-1 rounded-full bg-gold/15 text-gold text-xs font-bold">Helwan University • 2019</span>
+                    <h3 class="text-base font-extrabold text-ivory">Training — Music Library, Helwan University</h3>
+                    <p class="text-xs text-muted leading-relaxed" data-ar="تدريب ميداني بمكتبة الموسيقى بجامعة حلوان." data-en="Field training at the Music Library, Helwan University.">تدريب ميداني بمكتبة الموسيقى بجامعة حلوان.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 lg:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12 reveal-item">
+                <span class="inline-block text-xs font-bold uppercase tracking-wider text-gold"
+                      data-ar="بيانات التواصل" data-en="Contact Details">بيانات التواصل</span>
+                <h2 class="text-2xl sm:text-4xl lg:text-5xl font-extrabold text-ivory mt-2"
+                    data-ar="تواصل معي مباشرة" data-en="Get in Touch Directly">
+                    تواصل معي مباشرة
+                </h2>
+            </div>
+
+            <!-- 4 Reference Contact Cards -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-5 reveal-item">
+                <!-- Card 1: LinkedIn -->
+                <div class="luxury-panel p-6 rounded-3xl flex flex-col justify-between gap-6">
+                    <div class="space-y-4">
+                        <div class="flex justify-end">
+                            <span class="w-11 h-11 rounded-2xl bg-gold/15 border border-gold/30 text-gold flex items-center justify-center font-extrabold text-sm">in</span>
+                        </div>
+                        <p class="text-xs text-muted font-semibold" data-ar="الحساب المهني على لينكد إن" data-en="LinkedIn Professional Profile">الحساب المهني على لينكد إن</p>
+                        <p id="contact-linkedin" dir="ltr" class="text-sm font-extrabold text-ivory break-all leading-relaxed">linkedin.com/in/mahmoud-nabil-164a20186</p>
+                    </div>
+                    <div class="flex items-center gap-2 pt-2">
+                        <button type="button" onclick="copyText('contact-linkedin', 'تم نسخ رابط لينكد إن', 'LinkedIn URL copied')"
+                                class="w-10 h-10 rounded-xl bg-obsidian hover:bg-gold hover:text-obsidian border border-white/10 text-ivory flex items-center justify-center transition-colors flex-shrink-0"
+                                title="Copy LinkedIn URL">
+                            <i class="fa-regular fa-copy text-xs"></i>
+                        </button>
+                        <a href="https://www.linkedin.com/in/mahmoud-nabil-164a20186/" target="_blank" rel="noopener noreferrer"
+                           class="flex-1 py-2.5 px-4 rounded-xl bg-obsidian hover:bg-gold hover:text-obsidian border border-white/15 hover:border-gold text-xs font-extrabold text-ivory text-center transition-all">
+                            <span data-ar="فتح الحساب" data-en="Open Profile">فتح الحساب</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 2: Email (Highlighted Gold Border) -->
+                <div class="luxury-panel p-6 rounded-3xl flex flex-col justify-between gap-6 border-gold/50 shadow-gold-sm">
+                    <div class="space-y-4">
+                        <div class="flex justify-end">
+                            <span class="w-11 h-11 rounded-2xl bg-gold/15 border border-gold/35 text-gold flex items-center justify-center text-sm">
+                                <i class="fa-solid fa-envelope"></i>
+                            </span>
+                        </div>
+                        <p class="text-xs text-muted font-semibold" data-ar="البريد الإلكتروني" data-en="Email Address">البريد الإلكتروني</p>
+                        <p id="contact-email" dir="ltr" class="text-sm sm:text-base font-extrabold text-ivory break-all">nabilmedo48@gmail.com</p>
+                    </div>
+                    <div class="flex items-center gap-2 pt-2">
+                        <button type="button" onclick="copyText('contact-email', 'تم نسخ البريد الإلكتروني', 'Email copied')"
+                                class="w-10 h-10 rounded-xl bg-obsidian hover:bg-gold hover:text-obsidian border border-white/10 text-ivory flex items-center justify-center transition-colors flex-shrink-0"
+                                title="Copy Email">
+                            <i class="fa-regular fa-copy text-xs"></i>
+                        </button>
+                        <a href="mailto:nabilmedo48@gmail.com"
+                           class="flex-1 py-2.5 px-4 rounded-xl bg-gold hover:bg-gold-light text-obsidian text-xs font-extrabold text-center transition-all flex items-center justify-center gap-1.5">
+                            <i class="fa-solid fa-paper-plane text-[11px]"></i>
+                            <span data-ar="مراسلة" data-en="Send Email">مراسلة</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 3: Phone & WhatsApp -->
+                <div class="luxury-panel p-6 rounded-3xl flex flex-col justify-between gap-6">
+                    <div class="space-y-3.5">
+                        <div class="flex justify-end">
+                            <span class="w-11 h-11 rounded-2xl bg-gold/15 border border-gold/30 text-gold flex items-center justify-center text-sm">
+                                <i class="fa-solid fa-phone"></i>
+                            </span>
+                        </div>
+                        <p class="text-xs text-muted font-semibold" data-ar="أرقام الهاتف وواتساب" data-en="Phone & WhatsApp Numbers">أرقام الهاتف وواتساب</p>
+
+                        <div class="px-3.5 py-2.5 rounded-2xl bg-obsidian border border-white/[0.08] flex items-center justify-between gap-2">
+                            <span id="phone-num-1" dir="ltr" class="text-sm font-extrabold text-ivory">01288308538</span>
+                            <div class="flex items-center gap-2 text-xs">
+                                <a href="tel:01288308538" class="text-gold hover:text-gold-light" title="Call 01288308538">
+                                    <i class="fa-solid fa-phone"></i>
+                                </a>
+                                <a href="https://wa.me/201288308538" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:text-emerald-300" title="WhatsApp 01288308538">
+                                    <i class="fa-brands fa-whatsapp text-sm"></i>
+                                </a>
+                                <button type="button" onclick="copyText('phone-num-1', 'تم نسخ الرقم 01288308538', 'Copied 01288308538')" class="text-muted hover:text-ivory" title="Copy">
+                                    <i class="fa-regular fa-copy"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="px-3.5 py-2.5 rounded-2xl bg-obsidian border border-white/[0.08] flex items-center justify-between gap-2">
+                            <span id="phone-num-2" dir="ltr" class="text-sm font-extrabold text-ivory">01029452247</span>
+                            <div class="flex items-center gap-2 text-xs">
+                                <a href="tel:01029452247" class="text-gold hover:text-gold-light" title="Call 01029452247">
+                                    <i class="fa-solid fa-phone"></i>
+                                </a>
+                                <a href="https://wa.me/201029452247" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:text-emerald-300" title="WhatsApp 01029452247">
+                                    <i class="fa-brands fa-whatsapp text-sm"></i>
+                                </a>
+                                <button type="button" onclick="copyText('phone-num-2', 'تم نسخ الرقم 01029452247', 'Copied 01029452247')" class="text-muted hover:text-ivory" title="Copy">
+                                    <i class="fa-regular fa-copy"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <button type="button" onclick="copyBothPhones()"
+                            class="w-full py-2.5 px-4 rounded-xl bg-obsidian hover:bg-gold hover:text-obsidian border border-white/15 hover:border-gold text-xs font-extrabold text-ivory transition-all flex items-center justify-center gap-1.5">
+                        <i class="fa-regular fa-copy"></i>
+                        <span data-ar="نسخ الرقمين" data-en="Copy Both Numbers">نسخ الرقمين</span>
+                    </button>
+                </div>
+
+                <!-- Card 4: Location -->
+                <div class="luxury-panel p-6 rounded-3xl flex flex-col justify-between gap-6">
+                    <div class="space-y-3.5">
+                        <div class="flex justify-end">
+                            <span class="w-11 h-11 rounded-2xl bg-gold/15 border border-gold/30 text-gold flex items-center justify-center text-sm">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </span>
+                        </div>
+                        <p class="text-xs text-muted font-semibold" data-ar="الموقع ومقر العمل" data-en="Location & Workplace">الموقع ومقر العمل</p>
+                        <p id="contact-location" class="text-base sm:text-lg font-extrabold text-ivory"
+                           data-ar="الجيزة / القاهرة، مصر" data-en="Giza / Cairo, Egypt">الجيزة / القاهرة، مصر</p>
+                        <p class="text-xs font-bold text-gold"
+                           data-ar="Academic Librarian • جامعة بدر بالقاهرة"
+                           data-en="Academic Librarian • Badr University in Cairo">Academic Librarian • جامعة بدر بالقاهرة</p>
+                    </div>
+                    <button type="button" onclick="copyText('contact-location', 'تم نسخ الموقع الجغرافي', 'Location copied')"
+                            class="w-full py-2.5 px-4 rounded-xl bg-obsidian hover:bg-gold hover:text-obsidian border border-white/15 hover:border-gold text-xs font-extrabold text-ivory transition-all flex items-center justify-center gap-1.5">
+                        <i class="fa-regular fa-copy"></i>
+                        <span data-ar="نسخ الموقع" data-en="Copy Location">نسخ الموقع</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Interactive Contact Form Below Cards -->
+            <form onsubmit="handleContactSubmit(event)" class="mt-8 luxury-panel p-6 sm:p-8 rounded-3xl space-y-4 reveal-item">
+                <h3 class="text-lg font-extrabold text-ivory" data-ar="إرسال رسالة مباشرة" data-en="Send a Direct Message">إرسال رسالة مباشرة</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-xs font-semibold text-muted mb-1.5" data-ar="الاسم" data-en="Your Name">الاسم</label>
+                        <input type="text" id="msg-name" required
+                               class="w-full px-4 py-2.5 rounded-xl bg-obsidian border border-white/15 focus:border-gold outline-none text-sm text-ivory">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-muted mb-1.5" data-ar="البريد الإلكتروني" data-en="Your Email">البريد الإلكتروني</label>
+                        <input type="email" id="msg-email" required
+                               class="w-full px-4 py-2.5 rounded-xl bg-obsidian border border-white/15 focus:border-gold outline-none text-sm text-ivory">
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold text-muted mb-1.5" data-ar="الرسالة" data-en="Message">الرسالة</label>
+                    <textarea id="msg-body" rows="4" required
+                              class="w-full px-4 py-2.5 rounded-xl bg-obsidian border border-white/15 focus:border-gold outline-none text-sm text-ivory resize-none"></textarea>
+                </div>
+                <button type="submit"
+                        class="w-full py-3 px-5 rounded-xl bg-gold hover:bg-gold-light text-obsidian font-extrabold text-sm transition-all shadow-gold-sm flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-paper-plane"></i>
+                    <span data-ar="إرسال الرسالة" data-en="Send Message">إرسال الرسالة</span>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 bg-charcoal border-t border-white/[0.07] text-center text-xs sm:text-sm text-muted">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <p data-ar="© 2026 محمود نبيل مختار عبد الرحمن — Academic Librarian، جامعة بدر بالقاهرة."
+               data-en="© 2026 Mahmoud Nabil Mokhtar Abdulrahman — Academic Librarian, Badr University in Cairo.">
+                © 2026 محمود نبيل مختار عبد الرحمن — Academic Librarian، جامعة بدر بالقاهرة.
+            </p>
+            <div class="flex items-center gap-4">
+                <a href="#summary" class="hover:text-gold transition-colors" data-ar="نبذة عامة" data-en="Summary">نبذة عامة</a>
+                <a href="#experience" class="hover:text-gold transition-colors" data-ar="الخبرات" data-en="Experience">الخبرات</a>
+                <a href="#contact" class="hover:text-gold transition-colors" data-ar="التواصل" data-en="Contact">التواصل</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Main Interactive Application Script -->
+    <script>
+        (function () {
+            const LANG_KEY = "mn_portfolio_lang_v1";
+            const OWNER_LOCK_KEY = "mn_owner_unlocked_v1";
+            const PHOTO_STORAGE_KEY = "mn_owner_portrait_v1";
+            const OWNER_PIN = "2026";
+
+            let currentLang = "ar";
+            let isOwnerUnlocked = true;
+            let toastTimeout = null;
+
+            /**
+             * Displays a non-blocking toast notification in the active language.
+             */
+            function showToast(arMessage, enMessage) {
+                const banner = document.getElementById("toast-banner");
+                const textEl = document.getElementById("toast-text");
+                if (!banner || !textEl) return;
+
+                textEl.textContent = currentLang === "ar" ? arMessage : enMessage;
+                banner.classList.remove("opacity-0", "translate-y-4", "pointer-events-none");
+                banner.classList.add("opacity-100", "translate-y-0");
+
+                if (toastTimeout) clearTimeout(toastTimeout);
+                toastTimeout = setTimeout(() => {
+                    banner.classList.remove("opacity-100", "translate-y-0");
+                    banner.classList.add("opacity-0", "translate-y-4", "pointer-events-none");
+                }, 2800);
+            }
+
+            window.showToast = showToast;
+
+            /**
+             * Applies RTL/LTR direction and updates all bilingual [data-ar]/[data-en] elements.
+             */
+            function applyLanguage(lang) {
+                currentLang = lang === "en" ? "en" : "ar";
+                const htmlEl = document.documentElement;
+                htmlEl.lang = currentLang;
+                htmlEl.dir = currentLang === "ar" ? "rtl" : "ltr";
+
+                document.querySelectorAll("[data-ar][data-en]").forEach((el) => {
+                    const nextText = el.getAttribute(currentLang === "ar" ? "data-ar" : "data-en");
+                    if (nextText !== null) {
+                        el.textContent = nextText;
+                    }
+                });
+
+                const langLabel = document.getElementById("lang-switch-label");
+                if (langLabel) {
+                    langLabel.textContent = currentLang === "ar" ? "English" : "العربية";
+                }
+
+                try {
+                    localStorage.setItem(LANG_KEY, currentLang);
+                } catch (_err) {
+                    // Ignore storage errors
+                }
+            }
+
+            function toggleLanguage() {
+                applyLanguage(currentLang === "ar" ? "en" : "ar");
+            }
+
+            window.toggleLanguage = toggleLanguage;
+
+            /**
+             * Updates Owner Mode UI controls based on lock state.
+             */
+            function renderOwnerModeUI() {
+                const icon = document.getElementById("owner-mode-icon");
+                const label = document.getElementById("owner-mode-label");
+                const controls = document.getElementById("owner-photo-controls");
+                const visitorBadge = document.getElementById("visitor-photo-badge");
+                const lightboxUploadBtn = document.getElementById("lightbox-upload-btn");
+
+                if (isOwnerUnlocked) {
+                    if (icon) icon.className = "fa-solid fa-lock-open";
+                    if (label) {
+                        label.setAttribute("data-ar", "وضع المالك: مفعل");
+                        label.setAttribute("data-en", "Owner: Unlocked");
+                        label.textContent = currentLang === "ar" ? "وضع المالك: مفعل" : "Owner: Unlocked";
+                    }
+                    if (controls) controls.classList.remove("hidden");
+                    if (visitorBadge) visitorBadge.classList.add("hidden");
+                    if (lightboxUploadBtn) lightboxUploadBtn.classList.remove("hidden");
+                } else {
+                    if (icon) icon.className = "fa-solid fa-lock";
+                    if (label) {
+                        label.setAttribute("data-ar", "وضع الزائر: مقفل");
+                        label.setAttribute("data-en", "Visitor: Locked");
+                        label.textContent = currentLang === "ar" ? "وضع الزائر: مقفل" : "Visitor: Locked";
+                    }
+                    if (controls) controls.classList.add("hidden");
+                    if (visitorBadge) visitorBadge.classList.remove("hidden");
+                    if (lightboxUploadBtn) lightboxUploadBtn.classList.add("hidden");
+                }
+            }
+
+            function openOwnerPinModal() {
+                const modal = document.getElementById("owner-pin-modal");
+                const input = document.getElementById("owner-pin-input");
+                const errorEl = document.getElementById("owner-pin-error");
+                if (errorEl) errorEl.classList.add("hidden");
+                if (input) {
+                    input.value = "";
+                    setTimeout(() => input.focus(), 50);
+                }
+                if (modal) modal.classList.remove("hidden");
+            }
+
+            function closeOwnerPinModal() {
+                const modal = document.getElementById("owner-pin-modal");
+                if (modal) modal.classList.add("hidden");
+            }
+
+            function submitOwnerPin() {
+                const input = document.getElementById("owner-pin-input");
+                const errorEl = document.getElementById("owner-pin-error");
+                if (!input) return;
+
+                if (input.value.trim() === OWNER_PIN) {
+                    isOwnerUnlocked = true;
+                    try {
+                        localStorage.setItem(OWNER_LOCK_KEY, "1");
+                    } catch (_err) {}
+                    closeOwnerPinModal();
+                    renderOwnerModeUI();
+                    showToast("تم تفعيل وضع المالك", "Owner mode unlocked");
+                } else if (errorEl) {
+                    errorEl.classList.remove("hidden");
+                }
+            }
+
+            function toggleOwnerMode() {
+                if (isOwnerUnlocked) {
+                    isOwnerUnlocked = false;
+                    try {
+                        localStorage.setItem(OWNER_LOCK_KEY, "0");
+                    } catch (_err) {}
+                    renderOwnerModeUI();
+                    showToast("تم التبديل إلى وضع عرض الزوار", "Switched to visitor view");
+                } else {
+                    openOwnerPinModal();
+                }
+            }
+
+            window.toggleOwnerMode = toggleOwnerMode;
+            window.closeOwnerPinModal = closeOwnerPinModal;
+            window.submitOwnerPin = submitOwnerPin;
+
+            /**
+             * Synchronizes the portrait image across header, hero, and lightbox.
+             */
+            function syncPortraitImages(src) {
+                document.querySelectorAll("img[data-portrait-img]").forEach((img) => {
+                    img.dataset.fallbackStep = "0";
+                    img.dataset.fallbackDone = "0";
+                    img.dataset.triedSaved = "1";
+                    img.src = src;
+                });
+            }
+
+            function triggerPhotoUpload() {
+                if (!isOwnerUnlocked) {
+                    openOwnerPinModal();
+                    return;
+                }
+                const fileInput = document.getElementById("portrait-file-input");
+                if (fileInput) fileInput.click();
+            }
+
+            function processUploadedFile(file) {
+                if (!isOwnerUnlocked) {
+                    openOwnerPinModal();
+                    return;
+                }
+                if (!file || !file.type.startsWith("image/")) {
+                    showToast("يرجى اختيار ملف صورة صالح", "Please choose a valid image file");
+                    return;
+                }
+
+                const reader = new FileReader();
+                reader.onload = function (evt) {
+                    const dataUrl = evt.target && evt.target.result;
+                    if (typeof dataUrl === "string" && dataUrl.startsWith("data:image/")) {
+                        try {
+                            localStorage.setItem(PHOTO_STORAGE_KEY, dataUrl);
+                        } catch (_err) {
+                            showToast("تم عرض الصورة مؤقتاً (حجم الملف كبير للتخزين الدائم)", "Preview updated (file too large for localStorage)");
+                        }
+                        syncPortraitImages(dataUrl);
+                        showToast("تم تحديث الصورة الشخصية بنجاح", "Personal photo updated");
+                    }
+                };
+                reader.readAsDataURL(file);
+            }
+
+            function handlePhotoUpload(event) {
+                const file = event && event.target && event.target.files && event.target.files[0];
+                if (file) {
+                    processUploadedFile(file);
+                    event.target.value = "";
+                }
+            }
+
+            function handlePortraitDragOver(event) {
+                event.preventDefault();
+                if (!isOwnerUnlocked) return;
+                const dropzone = document.getElementById("portrait-dropzone");
+                if (dropzone) dropzone.classList.add("drag-active");
+            }
+
+            function handlePortraitDragLeave() {
+                const dropzone = document.getElementById("portrait-dropzone");
+                if (dropzone) dropzone.classList.remove("drag-active");
+            }
+
+            function handlePortraitDrop(event) {
+                event.preventDefault();
+                handlePortraitDragLeave();
+                if (!isOwnerUnlocked) {
+                    openOwnerPinModal();
+                    return;
+                }
+                const file = event && event.dataTransfer && event.dataTransfer.files && event.dataTransfer.files[0];
+                if (file) processUploadedFile(file);
+            }
+
+            function resetPhotoToDefault() {
+                if (!isOwnerUnlocked) {
+                    openOwnerPinModal();
+                    return;
+                }
+                try {
+                    localStorage.removeItem(PHOTO_STORAGE_KEY);
+                } catch (_err) {}
+                const defaultSrc = window.__PORTRAIT_DEFAULT__ || "15e87e3d-8986-4456-a85b-d8f25c908b71_5.png";
+                document.querySelectorAll("img[data-portrait-img]").forEach((img) => {
+                    img.dataset.fallbackStep = "0";
+                    img.dataset.fallbackDone = "0";
+                    img.dataset.triedSaved = "0";
+                    img.src = defaultSrc;
+                });
+                showToast("تمت استعادة الصورة الافتراضية", "Default photo restored");
+            }
+
+            window.triggerPhotoUpload = triggerPhotoUpload;
+            window.handlePhotoUpload = handlePhotoUpload;
+            window.handlePortraitDragOver = handlePortraitDragOver;
+            window.handlePortraitDragLeave = handlePortraitDragLeave;
+            window.handlePortraitDrop = handlePortraitDrop;
+            window.resetPhotoToDefault = resetPhotoToDefault;
+
+            /**
+             * Lightbox & Mobile Drawer Controls
+             */
+            function openLightbox() {
+                const lb = document.getElementById("portrait-lightbox");
+                if (lb) lb.classList.remove("hidden");
+            }
+
+            function closeLightbox() {
+                const lb = document.getElementById("portrait-lightbox");
+                if (lb) lb.classList.add("hidden");
+            }
+
+            function toggleMobileDrawer() {
+                const drawer = document.getElementById("mobile-drawer");
+                if (drawer) drawer.classList.toggle("hidden");
+            }
+
+            window.openLightbox = openLightbox;
+            window.closeLightbox = closeLightbox;
+            window.toggleMobileDrawer = toggleMobileDrawer;
+
+            /**
+             * Copies text from an element ID to the clipboard with fallback.
+             */
+            function copyText(elementId, arMsg, enMsg) {
+                const el = document.getElementById(elementId);
+                if (!el) return;
+                const value = el.textContent.trim();
+
+                const tempInput = document.createElement("input");
+                tempInput.value = value;
+                document.body.appendChild(tempInput);
+                tempInput.select();
+                try {
+                    document.execCommand("copy");
+                    showToast(arMsg, enMsg);
+                } catch (_err) {
+                    showToast("تعذر النسخ تلقائياً", "Unable to copy automatically");
+                }
+                document.body.removeChild(tempInput);
+            }
+
+            /**
+             * Copies both phone numbers together to clipboard.
+             */
+            function copyBothPhones() {
+                const p1 = (document.getElementById("phone-num-1") || {}).textContent || "01288308538";
+                const p2 = (document.getElementById("phone-num-2") || {}).textContent || "01029452247";
+                const combined = `${p1.trim()} / ${p2.trim()}`;
+
+                const tempInput = document.createElement("input");
+                tempInput.value = combined;
+                document.body.appendChild(tempInput);
+                tempInput.select();
+                try {
+                    document.execCommand("copy");
+                    showToast("تم نسخ الرقمين بنجاح", "Both phone numbers copied");
+                } catch (_err) {
+                    showToast("تعذر النسخ تلقائياً", "Unable to copy automatically");
+                }
+                document.body.removeChild(tempInput);
+            }
+
+            window.copyText = copyText;
+            window.copyBothPhones = copyBothPhones;
+            function initScrollReveal() {
+                const items = document.querySelectorAll(".reveal-item");
+                if (!("IntersectionObserver" in window)) {
+                    items.forEach((el) => el.classList.add("is-visible"));
+                    return;
+                }
+
+                const observer = new IntersectionObserver(
+                    (entries) => {
+                        entries.forEach((entry) => {
+                            if (entry.isIntersecting) {
+                                entry.target.classList.add("is-visible");
+                                observer.unobserve(entry.target);
+                            }
+                        });
+                    },
+                    { threshold: 0.12 }
+                );
+
+                items.forEach((el) => observer.observe(el));
+            }
+
+            // Initialize state on load
+            try {
+                const savedLang = localStorage.getItem(LANG_KEY);
+                if (savedLang === "en" || savedLang === "ar") {
+                    currentLang = savedLang;
+                }
+                const savedLock = localStorage.getItem(OWNER_LOCK_KEY);
+                if (savedLock === "0") {
+                    isOwnerUnlocked = false;
+                }
+                const savedPhoto = localStorage.getItem(PHOTO_STORAGE_KEY);
+                if (savedPhoto && savedPhoto.startsWith("data:image/")) {
+                    syncPortraitImages(savedPhoto);
+                }
+            } catch (_err) {}
+
+            applyLanguage(currentLang);
+            renderOwnerModeUI();
+            initScrollReveal();
+        })();
+    </script>
+</body>
+</html>
